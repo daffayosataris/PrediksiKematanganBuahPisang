@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koki AI - Analisis Kematangan Buah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">🍌 Koki AI</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#hero">Home</a></li>
+                <li class="nav-item"><a href="#features">Fitur</a></li>
+                <li class="nav-item"><a href="#app-section">Mulai</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Jangan Buang Buah Anda!</h1>
+            <p class="hero-subtitle">Biar Koki AI kami menganalisis tingkat kematangannya dan memberikan resep yang sempurna. Dari mentah hingga terlalu matang, kami punya solusinya.</p>
+            <button id="ctaButton" class="cta-button">Mulai Analisis Sekarang <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </header>
+
+    <section class="features" id="features">
+        <h2 class="section-title">Bagaimana Cara Kerjanya?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-upload"></i>
+                <h3>1. Unggah Gambar</h3>
+                <p>Ambil foto pisang Anda dan unggah dengan mudah ke sistem kami.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-brain"></i>
+                <h3>2. Biarkan AI Menganalisis</h3>
+                <p>Model Machine Learning kami akan memprediksi tingkat kematangan dalam hitungan detik.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>3. Dapatkan Resep</h3>
+                <p>Koki AI (Gemini) akan langsung memberi Anda 3 resep kreatif sesuai kondisi pisang Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-wrapper" id="app-section" style="display: none;">
+        <h2 class="section-title">Coba Aplikasinya</h2>
+        
+        <div class="container" id="app-container">
+            <h1>🍌 Prediktor Kematangan & Koki AI 🤖</h1>
+            <p>Unggah gambar pisang Anda di sini untuk memulai!</p>
+
+            <div class="upload-area">
+                <label for="fileUpload" class="custom-file-upload">
+                    <i class="fas fa-image"></i> Pilih Gambar...
+                </label>
+                <input type="file" id="fileUpload" accept="image/*">
+                <span id="fileName">Tidak ada file dipilih</span>
+            </div>
+
+            <div class="preview-area">
+                <img id="imagePreview" src="" alt="Pratinjau Gambar">
+            </div>
+
+            <button id="predictButton" disabled>Prediksi Kematangan</button>
+
+            <div id="loader" class="loader" style="display: none;"></div>
+
+            <div id="resultArea" class="result-area" style="display: none;">
+                <h2>Hasil Analisis:</h2>
+                <p><strong>Tingkat Kematangan:</strong> <span id="resultLabel"></span></p>
+                <p><strong>Tingkat Keyakinan:</strong> <span id="resultConfidence"></span></p>
+                
+                <hr>
+                
+                <h3><i class="fas fa-lightbulb"></i> Rekomendasi Resep dari Koki AI:</h3>
+                <div id="resultRecipe"></div>
+            </div>
+        </div>
+        </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 - Dibuat oleh Yang Mulia dengan bantuan Koki AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
